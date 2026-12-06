@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below."
+title: "Physical-Optics RCS and Radar Detection Toolkit"
+type: software
+authors:
+  - family-names: "Sabilly"
+    given-names: "Ikhlas"
+    email: "ikhlas.sabilly@gmail.com"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+keywords:
+  - radar cross section
+  - physical optics
+  - Gordon integral
+  - radar range equation
+  - detection range
+  - electromagnetics
+  - MATLAB
+abstract: >-
+  A compact MATLAB physical-optics toolkit for the monostatic radar cross section of faceted bodies, validated against canonical analytic results, with a radar-range-equation model that turns signatures into detection ranges.
